@@ -1,4 +1,8 @@
  hello this is new line
+<<<<<<< HEAD
 this is the second new line hello
 this is third like
 this is the fourth commit
+=======
+this is the second new line hello
+>>>>>>> parent of 9ad3bd0 (this is third change)
